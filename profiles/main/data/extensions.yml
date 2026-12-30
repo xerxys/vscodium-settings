@@ -1,0 +1,26 @@
+disabled: []
+enabled:
+  - id: Delgan.qml-format
+    uuid: 73b5623e-0e0b-4cd1-b400-daf69e111d13
+  - id: ms-python.debugpy
+    uuid: 4bd5d2c9-9d65-401a-b0b2-7498d9f17615
+  - id: ms-python.python
+    uuid: f1f59ae4-9318-4f3c-a9b5-81b2eaa5f8a5
+  - id: ms-vscode.cmake-tools
+    uuid: 7c889349-8749-43d4-8b5e-08939936d7f4
+  - id: theqtcompany.qt
+    uuid: 31f3fdbe-d438-45ce-b980-4ae529f0b12a
+  - id: theqtcompany.qt-core
+    uuid: f5bc3648-b606-4bc2-a662-cfe2f0bda54d
+  - id: theqtcompany.qt-cpp
+    uuid: 838d328d-4ce7-4fb2-9f07-e79e8a486ab5
+  - id: theqtcompany.qt-python
+    uuid: 400cbcf1-9ee9-4ab5-aa4c-b464a7288089
+  - id: theqtcompany.qt-qml
+    uuid: daf7e7bd-fe35-4124-ac63-bd9a91d0c62c
+  - id: theqtcompany.qt-ui
+    uuid: 575c4c5c-725b-4965-b037-bc3f9785cb27
+  - id: zaaack.markdown-editor
+    uuid: d1d5603c-2be4-4f1b-b7b6-d7e908a8ad73
+  - id: zokugun.cron-tasks
+    uuid: b7bbbbd5-7a39-4312-87aa-ef6a41de67fb
