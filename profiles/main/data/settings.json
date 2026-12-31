@@ -15,7 +15,15 @@
     ],
     "workbench.browser.showInTitleBar": false,
     "workbench.statusBar.visible": false,
-    "workbench.layoutControl.enabled": false,
     "workbench.navigationControl.enabled": false,
-    "window.commandCenter": false
+    "window.commandCenter": false,
+    "qt-core.qtInstallationRoot": "/usr/bin",
+    "qt-qml.qmlls.customExePath": "/usr/bin/qmlls6",
+    "terminal.integrated.defaultProfile.linux": "clean-bash",
+    "terminal.integrated.profiles.linux": {
+        "clean-bash": {
+            "path": "/bin/bash",
+            "args": ["--noprofile", "--norc"]
+        }
+    }
 }
